@@ -1,0 +1,5 @@
+[github]
+timeout_seconds = 15
+
+[reports]
+default_format = "markdown"

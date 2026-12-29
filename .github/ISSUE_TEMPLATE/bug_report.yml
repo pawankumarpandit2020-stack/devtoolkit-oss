@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem with DevToolkit OSS.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Remove tokens and private repository information before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: DevToolkit version and Python version
+      placeholder: "0.1.0, Python 3.12"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and expected behavior
+      description: Include a minimal command and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include sanitized output and reproducible steps.
+    validations:
+      required: true
